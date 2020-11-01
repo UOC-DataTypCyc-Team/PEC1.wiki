@@ -23,7 +23,7 @@ El dataset contiene diferentes campos que pretenden responder a varias aspectos 
 
 - **Name**: Titulo que describe el producto
 - **Brand**: Marca fabricante del producto
-- **Quantity Liters**:Cantidad contenida en el producto
+- **Quantity Liters**: Cantidad contenida en el producto
 - **Price**: Precio del producto
  
 # Agradecimientos
