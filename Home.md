@@ -12,15 +12,25 @@ La idea es poder recolectar información de un ámbito donde puede ser interesan
 
 # Título del Dataset
 
+El título seleccionado para el dataset es el de **Ánalisis de Aceites de Motor para Vehículos de Combustión**
+
 # Representación gráfica
+
 
 # Contenido del Dataset
 
+El dataset contiene diferentes campos que pretenden responder a varias aspectos del producto, los campos del dataset y su significado son los siguientes:
+
+- **Name**: Titulo que describe el producto
+- **Brand**: Marca fabricante del producto
+- **Quantity Liters**:Cantidad contenida en el producto
+- **Price**: Precio del producto
+ 
 # Agradecimientos
 
 # Inspiración
 
-# Licéncia
+# Licencia
 
 # Código
 
