@@ -40,6 +40,8 @@ El dataset contiene diferentes campos que pretenden responder a varias aspectos 
 
 # Licencia
 
+La licencia escogida para este proyecto es la de _Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International_.
+
 # Código
 
 El código desarrollado ha sido en lenguaje python y se puede encontrar en el repositorio principal del siguiente enlace:
