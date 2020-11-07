@@ -16,6 +16,9 @@ El título seleccionado para el dataset es el de **Ánalisis de Aceites de Motor
 
 # Representación gráfica
 
+A continuación se adjunta una representación gráfica del dataset:
+
+
 
 # Contenido del Dataset
 
