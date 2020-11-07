@@ -39,6 +39,14 @@ El dataset contiene diferentes campos que pretenden responder a varias aspectos 
 
 # Código
 
+El código desarrollado ha sido en lenguaje python y se puede encontrar en el repositorio principal del siguiente enlace:
+
+[Código Desarrollado](https://github.com/UOC-DataTypCyc-Team/PEC1/)
+
+En el interior del repositorio existe el archivo README que indica las instrucciones para poder ser ejecutado así como el archivo requeriments.txt dónde se indica las librerías externas necesarias para la correcta ejecución.
+ 
 # Dataset
+
+El dataset se encuentra en el mismo repositorio con el nombre de data.csv 
 
 # Recursos
