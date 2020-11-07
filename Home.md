@@ -18,6 +18,8 @@ El título seleccionado para el dataset es el de **Ánalisis de Aceites de Motor
 
 A continuación se adjunta una representación gráfica del dataset:
 
+![](https://github.com/UOC-DataTypCyc-Team/PEC1/blob/main/Captura%20de%20pantalla%202020-11-07%20a%20las%2019.08.37.png)
+
 
 
 # Contenido del Dataset
