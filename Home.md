@@ -46,7 +46,7 @@ El código desarrollado ha sido en lenguaje python y se puede encontrar en el re
 
 [Código Desarrollado](https://github.com/UOC-DataTypCyc-Team/PEC1/)
 
-En el interior del repositorio existe el archivo _README.txt_ que indica las instrucciones para poder ser ejecutado así como el archivo _requeriments.txt_ dónde se indica las librerías externas necesarias para la correcta ejecución.
+En el interior del repositorio existe el archivo _README.md_ que indica las instrucciones para poder ser ejecutado así como el archivo _requeriments.txt_ dónde se indica las librerías externas necesarias para la correcta ejecución.
  
 # Dataset
 
