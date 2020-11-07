@@ -47,6 +47,8 @@ En el interior del repositorio existe el archivo README que indica las instrucci
  
 # Dataset
 
-El dataset se encuentra en el mismo repositorio con el nombre de data.csv 
+El dataset se encuentra en el mismo repositorio con el nombre de _data.csv_. Aunque el código es capaz de generarlo en cada ejecución.
+
+[dataset.csv](https://github.com/UOC-DataTypCyc-Team/PEC1/blob/main/data.csv) 
 
 # Recursos
