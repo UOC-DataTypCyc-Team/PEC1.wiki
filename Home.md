@@ -54,6 +54,6 @@ En el interior del repositorio existe el archivo _README.md_ que indica las inst
 
 El dataset se encuentra en el mismo repositorio con el nombre de _data.csv_. Aunque el código es capaz de generarlo en cada ejecución.
 
-[dataset.csv](https://github.com/UOC-DataTypCyc-Team/PEC1/blob/main/data.csv) 
+[dataset.csv](https://github.com/UOC-DataTypCyc-Team/PEC1/blob/main/data/data.csv) 
 
 # Recursos
